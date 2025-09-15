@@ -1,0 +1,15 @@
+=== ORDER RECEIPT ===
+Order ID: 1
+Date: 2025-09-09 14:17:24
+Customer: Test User (testuser)
+Email: test@example.com
+
+--- ORDER DETAILS ---
+Product: Test Product
+Category: Electronics
+Unit Price: $99.99
+Quantity: 2
+Total Price: $199.98
+Status: PENDING
+
+--- THANK YOU FOR YOUR ORDER ---

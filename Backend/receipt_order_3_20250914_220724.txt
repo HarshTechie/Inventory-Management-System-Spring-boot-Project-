@@ -1,0 +1,15 @@
+=== ORDER RECEIPT ===
+Order ID: 3
+Date: 2025-09-14 22:07:24
+Customer: Himani (Himanis)
+Email: himanis@gmail.com
+
+--- ORDER DETAILS ---
+Product: Bike
+Category: Vehicle
+Unit Price: $1500000.00
+Quantity: 1
+Total Price: $1500000.00
+Status: PENDING
+
+--- THANK YOU FOR YOUR ORDER ---

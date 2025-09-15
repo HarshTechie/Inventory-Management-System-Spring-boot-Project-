@@ -1,0 +1,186 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+:root {
+  --bg-start: #f7f9fc;
+  --bg-end: #eef2f7;
+  --card-bg: #ffffff;
+  --card-border: rgba(17, 24, 39, 0.06);
+  --shadow-sm: 0 6px 18px rgba(17, 24, 39, 0.08);
+  --shadow-lg: 0 14px 35px rgba(17, 24, 39, 0.12);
+  --primary: #0d6efd; /* Bootstrap primary */
+}
+
+/* Subtle page background */
+.auth-bg,
+body.auth-bg {
+  min-height: 100vh;
+  background: linear-gradient(145deg, var(--bg-start), var(--bg-end));
+  background-attachment: fixed;
+}
+
+/* Centering helper (optional if you already center via container) */
+.auth-center {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Form card styling */
+.auth-card {
+  width: 100%;
+  max-width: 520px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 220ms ease, transform 220ms ease;
+  overflow: hidden;
+}
+
+.auth-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+/* Optional top accent line */
+.auth-card::before {
+  content: "";
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(90deg, rgba(13,110,253,0.25), rgba(99,102,241,0.25), rgba(13,110,253,0.25));
+}
+
+/* Card inner spacing */
+.auth-card .card-body {
+  padding: 28px 28px 24px;
+}
+
+/* Titles and spacing */
+.auth-title {
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.auth-subtitle {
+  color: #6b7280;
+  font-size: 0.925rem;
+}
+
+/* Inputs: smoother focus ring and subtle background */
+.auth-input {
+  background-color: #fbfcfe;
+  border: 1px solid rgba(17, 24, 39, 0.12);
+  transition: border-color 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
+}
+
+.auth-input:focus {
+  background-color: #fff;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.12);
+  outline: none;
+}
+
+/* Buttons: slightly larger and full width */
+.auth-btn {
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+}
+
+/* Fine-tune alerts in cards */
+.auth-card .alert {
+  border-radius: 10px;
+  padding: 0.6rem 0.8rem;
+  margin-bottom: 0.9rem;
+}
+
+/* Link styles under forms */
+.auth-links small a {
+  text-decoration: none;
+}
+
+.auth-links small a:hover {
+  text-decoration: underline;
+}
+
+/* Small helper for icon row or secondary links */
+.auth-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* Mobile tweaks */
+@media (max-width: 480px) {
+  .auth-card .card-body {
+    padding: 22px 18px 18px;
+  }
+}

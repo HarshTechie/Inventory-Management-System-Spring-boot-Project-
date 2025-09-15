@@ -1,0 +1,15 @@
+=== ORDER RECEIPT ===
+Order ID: 1
+Date: 2025-09-14 19:51:48
+Customer: Harsh (Harsh)
+Email: harsh@gmail.com
+
+--- ORDER DETAILS ---
+Product: Porsche
+Category: Sports Cars
+Unit Price: $20000009.00
+Quantity: 1
+Total Price: $20000009.00
+Status: PENDING
+
+--- THANK YOU FOR YOUR ORDER ---

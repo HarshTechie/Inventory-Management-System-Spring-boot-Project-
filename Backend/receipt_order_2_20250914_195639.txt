@@ -1,0 +1,15 @@
+=== ORDER RECEIPT ===
+Order ID: 2
+Date: 2025-09-14 19:56:39
+Customer: Himani (Himani)
+Email: himani@gmail.com
+
+--- ORDER DETAILS ---
+Product: Porsche
+Category: Sports Cars
+Unit Price: $20000009.00
+Quantity: 1
+Total Price: $20000009.00
+Status: PENDING
+
+--- THANK YOU FOR YOUR ORDER ---
